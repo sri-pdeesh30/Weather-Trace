@@ -60,7 +60,7 @@ def main():
 
             file_path = Path("raw_data")/"weather_api"/date_folder/f"{city}_{timestamp_filename}_weather.json"
             file_path.parent.mkdir(parents=True, exist_ok=True)
-
+                                            
             with open(file_path, "w") as file:
                 json.dump(collected_data, file, indent=4)
 

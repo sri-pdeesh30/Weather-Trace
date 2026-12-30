@@ -18,7 +18,7 @@ def get_weather_data(coords):
             'latitude': latitude,
             'longitude': longitude,
             'hourly': 'temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m',
-            'timezone': 'auto',
+            'timezone': 'Asia/Kolkata',
             'forecast_days': 1
         } 
 
