@@ -102,5 +102,4 @@ def main():
    #saving in postgres database
 
 if __name__ == "__main__":
-    main()
-
+    extract_weather_data()
